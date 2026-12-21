@@ -1,0 +1,8 @@
+{
+  "name": "grain",
+  "version": "1.5.0",
+  "description": "Structural refactoring doctrine — cut with the grain of the code. Affordances over abilities, CRUDdy controllers, vertical slices. A ledger-driven wave pipeline from survey to drift.",
+  "author": {
+    "name": "llyam"
+  }
+}

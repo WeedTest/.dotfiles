@@ -1,0 +1,21 @@
+# Decisions bundled into the plugin. One id per line. Edit, then run scripts/sync.sh.
+# naming
+LNG-002
+LNG-004
+# structure
+STK-004
+STK-006
+STK-010
+# security
+SEC-001
+SEC-002
+# laravel
+LRV-001
+LRV-002
+LRV-003
+LRV-005
+LRV-006
+# php
+PHP-001
+PHP-002
+PHP-004

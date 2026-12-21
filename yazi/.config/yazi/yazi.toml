@@ -1,0 +1,12 @@
+[opener]
+edit = [
+    { run = 'hx %s', block = true, desc = "Helix" }
+]
+
+[open]
+rules = [
+    # Cette règle intercepte tous les fichiers (car le pattern de nom "*" correspond à tout)
+    { url= "*", use = "edit" }
+]
+[mgr]
+ratio = [2, 2, 4]

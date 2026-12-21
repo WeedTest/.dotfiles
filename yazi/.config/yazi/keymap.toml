@@ -1,0 +1,37 @@
+# Copy the hovered file to the system clipboard (wl-copy detects the type).
+[[mgr.prepend_keymap]]
+on   = [ "c", "w" ]
+run  = 'shell -- wl-copy < %h'
+desc = "Copy file to system clipboard"
+
+# Drag the selected files (or the hovered one) into another app.
+[[mgr.prepend_keymap]]
+on   = [ "c", "d" ]
+run  = 'shell -- ripdrag -x %s'
+desc = "Drag file with ripdrag"
+
+# Zip the selected files (or the hovered one) into <project>_files.zip at the
+# project root, recorded in ~/.zips/<project>/files.zip.
+[[mgr.prepend_keymap]]
+on   = [ "c", "z" ]
+run  = 'shell --block -- zip.sh files %s; printf "\nPress Enter to go back to yazi "; read _'
+desc = "Zip selected files (zip.sh files)"
+
+# Send the selected files (or the hovered one) to the local PC over the open SSH
+# session with trzsz. Needs the client to connect with tssh, not plain ssh.
+[[mgr.prepend_keymap]]
+on   = [ "c", "r" ]
+run  = 'shell --block -- tsz -d %s'
+desc = "Download selected files to the local PC (trzsz)"
+
+# Print the selected files (or the hovered one) one after the other, in a pager.
+[[mgr.prepend_keymap]]
+on   = [ "c", "A" ]
+run  = 'shell --block -- cat %s | less -R'
+desc = "Cat selected files in a pager"
+
+# Print the selected files (or the hovered one) as plain text, without a pager.
+[[mgr.prepend_keymap]]
+on   = [ "c", "a" ]
+run  = 'shell --block -- cat %s; printf "\nPress Enter to go back to yazi "; read _'
+desc = "Cat selected files without a pager"

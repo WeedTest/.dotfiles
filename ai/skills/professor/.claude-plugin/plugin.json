@@ -1,0 +1,8 @@
+{
+  "name": "professor",
+  "version": "1.0.0",
+  "description": "Dev teaching. unblock: find why a learner is stuck and give hints, never touch the code. audit: write a convention audit to trash/audits/. French STE output, child-level analogies, a 3-choice quiz.",
+  "author": {
+    "name": "llyam"
+  }
+}

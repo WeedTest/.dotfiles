@@ -1,0 +1,120 @@
+# nix flakes
+github:nix-community/nixGL#default
+
+# desktop / wayland (niri session)
+nixpkgs#niri
+nixpkgs#fuzzel
+nixpkgs#swaybg
+nixpkgs#xwayland-satellite
+nixpkgs#xdg-desktop-portal-gnome
+nixpkgs#playerctl
+nixpkgs#wev
+
+# terminal / shell
+nixpkgs#warp-terminal
+nixpkgs#rio
+nixpkgs#atuin
+nixpkgs#zoxide
+nixpkgs#eza
+nixpkgs#bat
+nixpkgs#fzf
+nixpkgs#fastfetch
+nixpkgs#hyfetch
+nixpkgs#tree
+
+# dev - languages / toolchains
+nixpkgs#go
+nixpkgs#deno
+nixpkgs#nodejs_26
+nixpkgs#php85
+nixpkgs#php85Packages.composer
+nixpkgs#openjdk21
+nixpkgs#rustup
+nixpkgs#luajit
+nixpkgs#asdf-vm
+nixpkgs#uv
+nixpkgs#bun
+nixpkgs#dotnet-sdk_10
+nixpkgs#csharp-ls
+
+# dev - build tools
+nixpkgs#cmake
+nixpkgs#meson
+nixpkgs#ninja
+nixpkgs#protobuf
+
+# dev - cli utilities
+nixpkgs#ripgrep
+nixpkgs#sd
+nixpkgs#rnr
+nixpkgs#jq
+nixpkgs#shellcheck
+nixpkgs#shfmt
+nixpkgs#gh
+nixpkgs#delta
+nixpkgs#ruff
+nixpkgs#mago
+nixpkgs#tlrc
+nixpkgs#nmap
+nixpkgs#lftp
+nixpkgs#axel
+nixpkgs#stow
+nixpkgs#fd
+nixpkgs#htop
+nixpkgs#xh
+
+# media
+nixpkgs#ffmpeg
+
+# editors / IDE
+nixpkgs#neovim
+nixpkgs#helix
+nixpkgs#zed-editor
+nixpkgs#antigravity-ide
+
+# browsers
+nixpkgs#brave
+nixpkgs#google-chrome
+nixpkgs#microsoft-edge
+
+# communication
+nixpkgs#telegram-desktop
+nixpkgs#thunderbird
+
+# ai / ml
+nixpkgs#openai-whisper
+
+# fonts
+nixpkgs#nerd-fonts.fira-code
+
+# misc
+nixpkgs#servo
+nixpkgs#mailpit
+
+# uncategorized (new — sort me)
+nixpkgs#cloudflared
+nixpkgs#lxterminal
+nixpkgs#lynis
+nixpkgs#nim
+nixpkgs#nimble
+nixpkgs#scc
+nixpkgs#tokei
+nixpkgs#tree-sitter
+nixpkgs#universal-ctags
+
+# uncategorized (new — sort me)
+nixpkgs#devenv
+
+# uncategorized (new — sort me)
+
+# uncategorized (new — sort me)
+github:numtide/nix-ai-tools#crush
+
+# uncategorized (new — sort me)
+github:herdrdev/herdr/v0.9.5#default
+nixpkgs#buf
+nixpkgs#lazygit
+nixpkgs#scooter
+nixpkgs#yazi
+nixpkgs#ripdrag
+nixpkgs#kdePackages.breeze-icons
